@@ -1,18 +1,59 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
+
+// Sačuvan izbor ima prednost; bez njega prati se podešavanje sistema.
+function zeljenaTema() {
+  try {
+    const t = localStorage.getItem("tema");
+    if (t === "tamna" || t === "svetla") return t;
+  } catch {}
+  return matchMedia("(prefers-color-scheme: dark)").matches ? "tamna" : "svetla";
+}
+
+function primeni(t) {
+  if (document.documentElement.dataset.tema !== t) {
+    document.documentElement.dataset.tema = t;
+  }
+}
 
 export default function PrekidacTeme() {
   const [tema, setTema] = useState(null);
+  const putanja = usePathname();
+
+  // Posle svake navigacije ponovo primeni sačuvanu temu, za slučaj da je
+  // ponovno iscrtavanje stranice izbrisalo atribut sa <html>.
+  useEffect(() => {
+    const t = zeljenaTema();
+    primeni(t);
+    setTema(t);
+  }, [putanja]);
 
   useEffect(() => {
-    setTema(document.documentElement.dataset.tema || "svetla");
+    // Ako bilo šta drugo ukloni ili promeni atribut, odmah ga vrati.
+    const posmatrac = new MutationObserver(() => primeni(zeljenaTema()));
+    posmatrac.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["data-tema"],
+    });
+
+    // Promena u drugom tabu.
+    const naStorage = (e) => {
+      if (e.key === "tema") setTema(zeljenaTema()), primeni(zeljenaTema());
+    };
+    window.addEventListener("storage", naStorage);
+
+    return () => {
+      posmatrac.disconnect();
+      window.removeEventListener("storage", naStorage);
+    };
   }, []);
 
   function promeni() {
     const nova = tema === "tamna" ? "svetla" : "tamna";
-    document.documentElement.dataset.tema = nova;
     try { localStorage.setItem("tema", nova); } catch {}
+    primeni(nova);
     setTema(nova);
   }
 
