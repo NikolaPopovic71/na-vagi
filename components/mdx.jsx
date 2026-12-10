@@ -1,4 +1,5 @@
 // Komponente dostupne u svakom .mdx fajlu teme.
+import Link from "next/link";
 
 export function Cinjenice({ children }) {
   return (
@@ -33,4 +34,17 @@ export function Tip({ v }) {
   return <span className={`tip tip-${v}`}>{v}</span>;
 }
 
-export const mdxKomponente = { Cinjenice, Pozicija, Spor, Tip };
+// Unutrašnji linkovi (/teme/...) idu kroz Next Link: prelaz bez ponovnog
+// učitavanja stranice. Spoljni linkovi se otvaraju u novom tabu.
+export function A({ href = "", children, ...ostalo }) {
+  if (href.startsWith("/") || href.startsWith("#")) {
+    return <Link href={href} {...ostalo}>{children}</Link>;
+  }
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer" {...ostalo}>
+      {children}
+    </a>
+  );
+}
+
+export const mdxKomponente = { Cinjenice, Pozicija, Spor, Tip, a: A };
