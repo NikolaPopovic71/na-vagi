@@ -1,0 +1,58 @@
+---
+pitanje: "Jesu li kripto kazina nova perionica novca?"
+sazetak: "Zašto se onlajn kazina koja primaju kriptovalute pominju u izveštajima o pranju novca, kako se trag na blokčejnu ipak prati i šta to znači za Srbiju."
+kategorija: "Ekonomija"
+azurirano: "2026-11-26"
+ai_pomoc: true
+izvori:
+  - naslov: "FATF: Risks of Gaming and Gambling (septembar 2026)"
+    url: "https://www.fatf-gafi.org/en/publications/Methodsandtrends/risks-of-gaming-and-gambling.html"
+  - naslov: "FATF: Targeted update on virtual assets and VASPs (Travel Rule)"
+  - naslov: "Zakon o digitalnoj imovini (Sl. glasnik RS 153/2020)"
+  - naslov: "Zakon o sprečavanju pranja novca i finansiranja terorizma"
+    url: "https://www.paragraf.rs/propisi/zakon_o_sprecavanju_pranja_novca_i_finansiranja_terorizma.html"
+ispravke: []
+---
+
+<Cinjenice>
+- FATF u izveštaju iz septembra 2026. ističe da **ilegalni i neregistrovani onlajn priređivači**, uz platne kanale kao što su e-novčanici i virtuelna imovina, predstavljaju jedan od najvećih rizika u sektoru igara na sreću.
+- Deo onlajn kazina registrovanih u jurisdikcijama sa slabim nadzorom dozvoljava uplatu i isplatu kriptovaluta uz minimalnu ili nikakvu proveru identiteta.
+- Javni blokčejn trajno beleži svaku transakciju. Specijalizovani alati za analizu blokčejna povezuju adrese sa poznatim servisima, uključujući kazina i menjačnice.
+- FATF-ovo **pravilo putovanja** (*Travel Rule*) obavezuje pružaoce usluga sa virtuelnom imovinom da uz transfer razmenjuju podatke o pošiljaocu i primaocu.
+- U Srbiji digitalnu imovinu uređuje Zakon o digitalnoj imovini, a pružaoci usluga povezanih sa digitalnom imovinom su obveznici Zakona o sprečavanju pranja novca. Kapitalni dobitak od prodaje digitalne imovine oporezuje se po stopi od 15%.
+</Cinjenice>
+
+## Kako izgleda šema
+
+FATF i analitičke kuće opisuju obrazac u tri koraka, isti kao kod klasičnog pranja novca:
+
+1. **Ulaganje.** Kriptovaluta nelegalnog porekla, npr. od prevara ili sajber kriminala, uplaćuje se na nalog neregulisanog kripto kazina.
+2. **Prikrivanje.** Odigra se minimalno, koliko pravila kazina traže za isplatu. Uplata ulazi u zajednički novčanik platforme, a isplata često stiže sa sasvim druge adrese, ponekad u drugoj kriptovaluti. Veza između ulaza i izlaza se time zamagljuje. Često se koriste stabilne kriptovalute vezane za dolar, da vrednost ne bi oscilirala.
+3. **Integracija.** Sredstva idu na novi novčanik, pa na regulisanu menjačnicu, gde se prodaju za evre ili dolare uz istoriju transakcija sa kazinom kao „dokaz“ porekla.
+
+## Kako se otkriva
+
+- **Klasterovanje adresa.** Kada menjačnica vidi da sredstva dolaze direktno sa adrese poznatog ofšor kazina, podiže nivo rizika klijenta i traži dodatne dokaze.
+- **Odnos uplate i isplate.** Ako novčanik uplati veliki iznos i posle kratkog vremena povuče skoro isto toliko, to liči na prolazni tok novca, a ne na igru.
+- **Pravilo putovanja.** Regulisani posrednici razmenjuju podatke o učesnicima transfera, pa anonimnost prestaje na prvoj regulisanoj tački.
+
+## Pozicije
+
+<Pozicija naziv="Kripto kazina su ozbiljan i rastući rizik">
+Spajaju brzinu prekograničnih kripto transfera sa odsustvom provere identiteta. Domaći regulator nema nikakvu nadležnost nad platformom registrovanom na drugom kraju sveta. Zabrana pristupa iz Srbije lako se zaobilazi VPN-om. Pravilo putovanja ne pomaže dok se novac kreće između privatnih novčanika i neregulisanih servisa.
+
+**Šta kažu oni koji se ne slažu:** novac mora u nekom trenutku da izađe kroz regulisanu menjačnicu ili banku, i tamo nastaje problem za perača.
+</Pozicija>
+
+<Pozicija naziv="Blokčejn je teži za pranje nego gotovina">
+Za razliku od gotovine, svaka kripto transakcija ostaje zauvek zabeležena i može se analizirati i godinama kasnije. Istražitelji su više puta pratili sredstva kroz složene lance transakcija. Svaki pokušaj da se kripto pretvori u evre ili dinare prolazi kroz proveru porekla i porez na kapitalni dobitak. Veliki deo onoga što se zove „kripto pranje novca“ zapravo je pranje novca koje je i počelo u kriptu, kroz prevare i hakovanja.
+
+**Šta kažu oni koji se ne slažu:** analiza blokčejna radi dobro kod velikih slučajeva sa resursima za istragu. Mnoštvo malih transfera kroz više mreža i servisa ostaje praktično neprovereno.
+</Pozicija>
+
+<Spor>
+- <Tip v="činjenica" /> Koliki deo nelegalnog novca zaista prolazi kroz kripto kazina. Procene analitičkih kuća se razlikuju i zavise od metodologije.
+- <Tip v="vrednost" /> Da li regulisati pristup stranim kripto kazinima, npr. blokadom sajtova i plaćanja, uz rizik ograničavanja slobode korisnika i guranja ka još manje vidljivim kanalima.
+</Spor>
+
+Povezano: [Koliko su kladionice i kazina pogodni za pranje novca?](/teme/pranje-novca-igre-na-srecu)

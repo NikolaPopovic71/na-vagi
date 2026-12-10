@@ -1,0 +1,68 @@
+---
+pitanje: "Može li tečna demokratija da zameni predstavnike?"
+sazetak: "Kako radi delegiranje glasa po temi, šta su pokazali eksperimenti u Nemačkoj, Argentini i Španiji, i koliko DAO-i zaista primenjuju ovaj model."
+kategorija: "Modeli odlučivanja"
+azurirano: "2026-11-19"
+ai_pomoc: true
+izvori:
+  - naslov: "Kling i dr.: Voting Behaviour and Power in Online Democracy: A Study of LiquidFeedback in Germany's Pirate Party (ICWSM 2015)"
+    url: "https://arxiv.org/abs/1503.07723"
+  - naslov: "Deseriis: Is Liquid Democracy Compatible with Representative Democracy? (Partecipazione e Conflitto, 2022)"
+    url: "https://doi.org/10.1285/i20356609v15i2p466"
+  - naslov: "Rezultati izbora CABA 2013, Grad Buenos Ajres"
+    url: "https://www.buenosaires.gob.ar/justiciayseguridad/elecciones/resultados-electorales/2013"
+  - naslov: "Ayuntamiento de Madrid: participativni budžet od 100 miliona evra"
+    url: "https://diario.madrid.es/blog/notas-de-prensa/la-ciudadania-madrilena-decide-328-proyectos-de-presupuestos-participativos/"
+  - naslov: "El Salto: otkazivanje 232 projekta participativnog budžeta (2020)"
+    url: "https://www.elsaltodiario.com/ayuntamiento-de-madrid/pp-y-ciudadanos-dilapidan-la-participacion-ciudadana-en-el-ayuntamiento-de-madrid"
+ispravke: []
+---
+
+<Cinjenice>
+- **Tečna demokratija** spaja neposredno i predstavničko odlučivanje. Svako može da glasa sam ili da svoj glas prenese nekom drugom, posebno za svaku temu, i da ga povuče kad god želi.
+- U klasičnom modelu delegiranje je **tranzitivno**: ako ti glas daš Marku, a Marko ga za poreska pitanja da Jeleni, tvoj glas stiže do Jelene. Ovako su radili LiquidFeedback i Adhocracy.
+- **Većina DAO-a ne radi tako.** U sistemima poput Compound, Uniswap, Optimism ili Arbitrum glas se prenosi jednom osobi, za sva pitanja, i ne prenosi se dalje. Tačnije je to zvati opozivim zastupanjem nego punom tečnom demokratijom. Delegiranje po temi postoji samo u pojedinim eksperimentima.
+- Da bi delegat mogao biti kontrolisan, njegovo glasanje mora biti javno. U LiquidFeedbacku Piratske partije svi glasovi su bili javni, što je otvorilo sukob sa principom tajnog glasanja.
+</Cinjenice>
+
+## Šta su pokazali eksperimenti
+
+### Piratska partija Nemačke i LiquidFeedback (2010–2013)
+
+Berlinski ogranak je prvi uveo LiquidFeedback 2010, a zatim i cela stranka. Članovi su kroz platformu razvijali predloge za program. Pirati su 2011–2012. ušli u četiri pokrajinska parlamenta, uključujući Berlin sa 8,9%. Na saveznim izborima 2013. nisu prešli cenzus, a kasnije su izgubili i pokrajinska mesta.
+
+Istraživanje Klinga i saradnika (2015), zasnovano na kompletnim podacima platforme, potvrdilo je postojanje **super-glasača**, korisnika sa velikim brojem prenetih glasova i znatnom teorijskom moći. Ali je utvrdilo i da su tu moć koristili umereno i najčešće glasali sa većinom. Uz to je aktivnost na platformi bila niska u odnosu na članstvo.
+
+Pad stranke se ne može pripisati samo softveru. Analitičari navode i unutrašnje sukobe, nedostatak profesionalnog vođstva i gubitak protestnih glasova u korist novih stranaka.
+
+### Partido de la Red i DemocracyOS, Buenos Ajres (2013)
+
+Stranka je obećala da će njeni poslanici u gradskoj skupštini glasati onako kako građani odluče na platformi DemocracyOS. Na izborima 2013. dobila je 21.943 glasa (1,11%) i nije osvojila mandat. Softver je kasnije korišćen za javne konsultacije, ali čisto savetodavno.
+
+### Madrid: Decide Madrid / Consul (2015–danas)
+
+Ovo nije tečna demokratija nego **participativni budžet**: građani predlažu projekte i glasaju o njima. Gradska uprava Manuele Karmene je razvila platformu Consul, a od 2017. do 2019. godišnje je preko nje raspoređivano 100 miliona evra. Nova uprava posle 2019. je zadržala platformu, ali je smanjila budžet za ove procese, a 2020. je proglasila neizvodljivim 232 ranije izglasana projekta.
+
+### Tajvan: vTaiwan
+
+Često se navodi kao primer tečne demokratije, ali **to nije**. vTaiwan je proces konsultacija koji koristi alat Pol.is za mapiranje mišljenja i nema delegiranje glasova. Detaljnije: [Pol.is i plenum](/teme/polis-i-plenum).
+
+## Pozicije
+
+<Pozicija naziv="Tečna demokratija kao unapređenje">
+Rešava osnovni problem neposredne demokratije, to da niko nema vremena za sve, a ne pravi stalnu političku klasu. Delegat koji izneveri gubi glasove odmah, a ne posle četiri godine. Znanje se koristi tamo gde postoji: o porezima odlučuju oni kojima veruješ po pitanju poreza.
+
+**Slabosti koje navode kritičari:** glasovi se koncentrišu kod malog broja ljudi; javno glasanje otvara prostor za pritisak i kupovinu glasova; ljudi retko zaista povlače delegiranje, pa opoziv ostaje više teorijski.
+</Pozicija>
+
+<Pozicija naziv="Tečna demokratija kao dopuna, ne zamena">
+Model dobro radi u zajednicama sa jasnim, stručnim temama: udruženjima, sindikatima, stambenim zajednicama, upravljanju softverskim projektima. Za državnu politiku nedostaju tajnost glasanja, pouzdana identifikacija i živa rasprava u kojoj ljudi menjaju mišljenje.
+
+**Slabosti koje navode kritičari:** ako se model nikad ne primeni šire, nikad se neće ni proveriti; i klasični parlamenti imaju sve te mane, samo u drugom obliku.
+</Pozicija>
+
+<Spor>
+- <Tip v="činjenica" /> Da li super-delegati u praksi zloupotrebljavaju moć. Postojeći podaci (Pirati) pokazuju da nisu, ali je uzorak mali.
+- <Tip v="činjenica" /> Da li bi učešće bilo veće u ozbiljnijim uslovima od partijskog eksperimenta.
+- <Tip v="vrednost" /> Šta je važnije: tajnost glasanja ili mogućnost da proveriš kako je glasao tvoj delegat.
+</Spor>
