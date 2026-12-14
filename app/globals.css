@@ -254,3 +254,10 @@ th { background: var(--tabela-zaglavlje); font-weight: 600; }
 }
 
 [data-tema="tamna"] .cip.sve.aktivan { color: var(--pozadina); }
+
+.pitanja { background: var(--povrsina); border: 1px solid var(--linija); border-radius: 10px; padding: 1.1rem 1.4rem; display: grid; gap: .9rem; }
+.pitanja label { display: grid; gap: .3rem; font: .9rem var(--sans); }
+.pitanja input, .pitanja select, .pitanja textarea { font: inherit; padding: .5rem .6rem; border: 1px solid var(--linija); border-radius: 6px; background: var(--pozadina, transparent); color: inherit; }
+.pitanja button { justify-self: start; font: 600 .9rem var(--sans); padding: .55rem 1.1rem; border: 0; border-radius: 6px; background: var(--akcent); color: #fff; cursor: pointer; }
+.pitanja button:disabled { opacity: .6; cursor: wait; }
+.pitanja .greska { color: #b3261e; }

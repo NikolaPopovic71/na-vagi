@@ -1,5 +1,6 @@
 // Komponente dostupne u svakom .mdx fajlu teme.
 import Link from "next/link";
+import Pitanja from "./Pitanja";
 
 export function Cinjenice({ children }) {
   return (
@@ -47,4 +48,4 @@ export function A({ href = "", children, ...ostalo }) {
   );
 }
 
-export const mdxKomponente = { Cinjenice, Pozicija, Spor, Tip, a: A };
+export const mdxKomponente = { Cinjenice, Pozicija, Spor, Tip, Pitanja, a: A };
